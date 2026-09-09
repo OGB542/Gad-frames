@@ -1,0 +1,99 @@
+/* Mobile-overrides for Gad-frames — forces phone-first layout */
+
+/* Container: narrow, phone-friendly */
+.container {
+  width: min(95%, 480px) !important;
+  margin: 0 auto !important;
+  padding-left: 8px !important;
+  padding-right: 8px !important;
+}
+
+/* Header: compact */
+header .container {
+  min-height: 56px !important;
+  gap: 12px !important;
+  padding: 8px 0 !important;
+}
+
+.logo {
+  font-size: 1.4rem !important;
+}
+
+/* Navigation: vertical stack for phone */
+.nav-links {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+  align-items: flex-start !important;
+  padding: 8px 0 !important;
+}
+
+.nav-links a {
+  padding: 10px 0 !important;
+  font-size: 1rem !important;
+}
+
+/* Make header actions compact */
+.theme-toggle, .btn, .btn-outline, .btn-secondary, .hero-btn {
+  width: 100% !important;
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+  box-sizing: border-box !important;
+}
+
+/* Hero: stack and make image responsive */
+.hero .container, .hero-content {
+  display: block !important;
+}
+
+.hero-image img, .project-card img, .collection-card img {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+}
+
+.hero-buttons {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+
+/* Grids: single column on phone */
+.collection-grid, .projects-grid, .why-grid, .reviews-grid, .process-grid {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 16px !important;
+}
+
+/* Form: full width inputs */
+.custom-order-form .form-row, .custom-order-form .form-group {
+  display: block !important;
+  width: 100% !important;
+}
+
+.custom-order-form input, .custom-order-form textarea, .custom-order-form select, .custom-order-submit {
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Reduce paddings and large radii for mobile */
+.section-header { margin-bottom: 28px !important; }
+.header, header { padding: 8px 0 !important; }
+
+/* Images and media: ensure they don't overflow fixed attributes */
+img { max-width: 100% !important; height: auto !important; }
+
+/* Force readable text sizes */
+h1 { font-size: clamp(1.6rem, 6vw, 2.2rem) !important; }
+h2 { font-size: clamp(1.3rem, 5vw, 1.6rem) !important; }
+
+/* Accessibility: larger touch targets */
+.nav-links a, .btn, .theme-toggle { min-height: 44px !important; }
+
+/* Final safeguard: remove desktop-only media-query overrides by forcing mobile styles as highest priority */
+@media (min-width: 480px) {
+  /* Keep mobile styles even on larger screens by re-applying key rules */
+  .container { width: min(95%, 480px) !important; }
+  .nav-links { flex-direction: column !important; }
+  .collection-grid, .projects-grid { grid-template-columns: 1fr !important; }
+}
