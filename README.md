@@ -2,6 +2,11 @@
 
 A responsive static website for Gad Frames. Open `index.html` directly or serve this directory with any static web server.
 
+## Deployment
+
+The site is published with GitHub Pages from the `main` branch root:
+https://ogb542.github.io/Gad-frames/
+
 ## Pages
 
 - `index.html` — homepage and aircraft-deployed navigation introduction
