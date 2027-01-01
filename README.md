@@ -4,7 +4,7 @@ A responsive static website for Gad Frames. Open `index.html` directly or serve 
 
 ## Deployment
 
-The site is published with GitHub Pages from the `main` branch root:
+The GitHub Actions workflow deploys the site on pushes to `main`. Enable GitHub Pages once in repository Settings → Pages with **GitHub Actions** as the build source. The site URL is:
 https://ogb542.github.io/Gad-frames/
 
 ## Pages
